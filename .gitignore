@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.env
+
+# VS Code
+.vscode/
+
+# Model checkpoints (optional)
+# Uncomment the next line if you DON'T want to upload the trained model
+# *.pth
+
+# OS files
+.DS_Store
+Thumbs.db
